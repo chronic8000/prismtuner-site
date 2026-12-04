@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PrismTuner</title>
+  <meta name="description" content="PrismTuner — take control of Windows on ARM. See which apps run natively or through Prism, then fine-tune per-app Prism compatibility settings." />
+  <link rel="icon" href="./favicon.ico" />
+  <link rel="apple-touch-icon" href="./logo.png" />
+  <style>
+    :root { color-scheme: dark; --accent: #3dd6c6; --bg: #0f1419; --muted: #9aa7b5; --text: #edf2f7; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; font-family: "Segoe UI", system-ui, sans-serif; color: var(--text);
+      background: radial-gradient(1100px 520px at 18% -8%, #1a3a36 0%, var(--bg) 55%);
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 4.5rem 1.25rem 3rem; }
+    .logo { width: 96px; height: 96px; border-radius: 18px; display: block; margin: 0 0 1.25rem; }
+    h1 { font-size: clamp(2.4rem, 5vw, 3.3rem); color: var(--accent); margin: 0 0 0.6rem; letter-spacing: -0.02em; font-weight: 650; }
+    .lead { color: var(--muted); font-size: 1.12rem; max-width: 38rem; line-height: 1.55; }
+    nav { margin-top: 2rem; display: flex; gap: 1.1rem; flex-wrap: wrap; }
+    a { color: var(--accent); }
+    .store {
+      display: inline-block; margin-top: 1.5rem; padding: 0.7rem 1.15rem; border-radius: 8px;
+      background: #16332f; border: 1px solid #2a5a54; color: var(--accent); text-decoration: none; font-weight: 600;
+    }
+    .store:hover { background: #1b3e39; }
+    .note { margin-top: 1.1rem; color: var(--muted); font-size: 0.98rem; }
+    .card {
+      margin-top: 2.5rem; padding: 1.25rem 1.35rem; border: 1px solid #2a3644; border-radius: 10px; background: #121820;
+    }
+    .card h2 { margin: 0 0 0.6rem; font-size: 1rem; color: var(--accent); }
+    .card ul { margin: 0; padding-left: 1.1rem; color: var(--muted); line-height: 1.55; }
+    footer { margin-top: 3rem; color: #667584; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="./logo.png" width="150" height="150" alt="PrismTuner logo" />
+    <h1>PrismTuner</h1>
+    <p class="lead">
+      Take control of Windows on ARM. See which apps run natively or through Prism,
+      then fine-tune per-app Prism compatibility settings with presets, a careful reset,
+      Explorer shortcuts and JSON backups.
+    </p>
+    <a class="store" href="https://apps.microsoft.com/detail/9N1F20D4FSZP">Get it on the Microsoft Store</a>
+    <p class="note">ARM64 only. Requires Windows 11 version 22H2 or later. It will not install on x64 PCs.</p>
+    <nav>
+      <a href="./privacy.html">Privacy policy</a>
+      <a href="./support.html">Support</a>
+    </nav>
+    <section class="card">
+      <h2>Microsoft Store listing links</h2>
+      <ul>
+        <li>Website — this page</li>
+        <li>Privacy policy — <a href="./privacy.html">privacy.html</a></li>
+        <li>Support — <a href="./support.html">support.html</a></li>
+        <li>Store product — <a href="https://apps.microsoft.com/detail/9N1F20D4FSZP">apps.microsoft.com/detail/9N1F20D4FSZP</a></li>
+      </ul>
+    </section>
+    <footer>Publisher: Chronic Engineering</footer>
+  </main>
+</body>
+</html>
